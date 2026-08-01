@@ -1,0 +1,29 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "hourei-hiki",
+  "main": "src/worker.tsx",
+  "compatibility_date": "2026-07-29",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "hourei-hiki.yhay81.com",
+      "custom_domain": true,
+    },
+  ],
+  "triggers": { "crons": ["36 20 * * *"] },
+  "observability": { "enabled": true },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "hourei-hiki",
+      "database_id": "215bd587-b958-425d-acb8-23d5bf8a7a85",
+      "migrations_dir": "migrations",
+    },
+  ],
+  "durable_objects": {
+    "bindings": [{ "name": "EGOV_GATE", "class_name": "EgovGate" }],
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["EgovGate"] }],
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+}

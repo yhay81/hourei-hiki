@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#243d36"/>
+  <path d="M12 13h16c4 0 7 2 9 5 2-3 5-5 9-5h6v36h-7c-4 0-7 1-8 3-2-2-5-3-9-3H12z" fill="#f7f0df" stroke="#b18a43" stroke-width="2"/>
+  <path d="M37 18v31M18 23h11M18 29h11M43 23h4M43 29h4" fill="none" stroke="#8b7b5e" stroke-width="2"/>
+  <rect x="17" y="33" width="14" height="10" fill="none" stroke="#9e3c32" stroke-width="2"/>
+  <text x="24" y="41" text-anchor="middle" font-family="serif" font-size="9" font-weight="bold" fill="#9e3c32">法</text>
+</svg>
